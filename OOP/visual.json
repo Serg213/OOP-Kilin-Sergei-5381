@@ -1,0 +1,11 @@
+{
+    "standard": {},
+    "enemies": {
+        "e": {"symbol": "e", "color": 196}
+    },
+    "impassable": {
+        "#": {"symbol": "#", "color": 226},
+        "F": {"symbol": "F", "color": 208}
+    },
+    "status tiles": {}
+}
